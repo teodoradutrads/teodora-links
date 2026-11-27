@@ -103,17 +103,28 @@
     .co .in { grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: center; }
     .co.flip .frame { order: 2; }
   }
+  .destaque { display:block; background:#2337F0; color:#fff; text-decoration:none; padding-top:16px; padding-bottom:16px; }
+  .destaque .in { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) 24px; gap:16px; align-items:center; }
+  .destaque small { display:block; font-size:12px; letter-spacing:.14em; text-transform:uppercase; opacity:.8; margin-bottom:6px; }
+  .destaque strong { display:block; font-size:20px; line-height:1.25; font-weight:600; }
+  .destaque em { display:block; font-style:normal; font-size:14px; opacity:.85; margin-top:4px; }
+  .destaque svg { width:22px; height:22px; fill:none; stroke:#fff; stroke-width:2; }
+  .destaque:hover { opacity:.9; }
   @media (prefers-reduced-motion: reduce) { h1 { animation: none; } a.row, a.wa { transition: none; } }
 </style>
 </head>
 <body>
 
+<a class="destaque gut" href="https://trudda.com/aula" target="_blank" rel="noopener">
+  <div class="in"><div><small>Novo · Aula aberta</small><strong>Como encantar seu cliente na prática</strong><em>Aula com a comunidade da Clint: gravação + material grátis</em></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+</a>
 <header class="hero">
   <img src="bandeira.jpg" alt="Praia de Florianópolis com bandeira vermelha fincada na areia e o mar azul ao fundo">
   <div class="top gut"><span>Teodora Dutra</span><nav aria-label="Empresas"><a href="#toda">Tóda</a><a href="#lota">Lota</a><a href="#trudda">Trudda</a></nav></div>
   <div class="caps gut"><p>Fundadora</p><p>Ajudo empresas digitais a vender mais</p></div>
   <h1>teodora</h1>
 </header>
+
 
 <section class="about gut" aria-labelledby="sobre">
   <div class="in">
@@ -167,6 +178,7 @@
         <h3>Cresça sem inchar.</h3>
         <p class="desc">Mentoria de 2 meses com IA para agências e empresas digitais crescerem sem inchar.</p>
         <div class="links">
+          <a class="row" href="https://trudda.com/aula" target="_blank" rel="noopener">Aula + material grátis<span>trudda.com/aula</span><svg class="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
           <a class="row" href="https://trudda.com/" target="_blank" rel="noopener">Site<span>trudda.com</span><svg class="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
           <a class="row" href="https://www.instagram.com/somostrudda/" target="_blank" rel="noopener">Instagram<span>@somostrudda</span><svg class="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
         </div>
